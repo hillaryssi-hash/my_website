@@ -1,0 +1,57 @@
+.n{font-size: 30px;}
+h1{
+    
+    color: rgb(205, 233, 255);
+    width: 95%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #a985d0, #357cf8);
+    border-radius: 50px 20px 50px 20px;
+    padding: 25px 40px;
+    box-shadow: inset 0 6px 15px (255, 255, 255, 0.25),
+                0 10px 35px (50, 50, 150, 0.35);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease-in-out;
+    text-transform: capitalize;
+
+}
+.titre{
+text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+body{
+    background-color: rgba(236, 109, 221, 0.341);
+}
+
+h3{
+    text-align: justify;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    color: #000;
+}
+
+.gallery{display: flex; overflow-x: auto; overflow-y: hidden;
+width: 100%; height: 150px; gap:15px; padding: 10px;
+scroll-snap-type: x mandatory; scroll-padding: 10px; scroll-behavior: smooth; 
+}
+
+.gallery img{
+    flex-shrink: 0; width: 300 px; height: 100%; object-fit: cover; 
+    border-radius: 8px; scroll-snap-align: start;
+
+    transition:transform 0.3s ease-in-out; cursor: pointer;
+}
+
+.gallery img:hover {
+transform: scale(1.05); box-shadow: 0 10px 20px rgba(0 0 0 0.2); z-index: 10;
+}
+
+.gallery{
+    -ms-overflow-style: none; scrollbar-width: none;
+}
+
+

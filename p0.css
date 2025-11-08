@@ -1,0 +1,23 @@
+strong{
+    color: rgb(241, 241, 84); 
+    font-size: 30px; 
+    text-align: justify; 
+    display: center;
+    margin-right: 10; margin-left:  200;
+}
+
+em{ 
+    color: white;
+     font-size: 25px; 
+     text-align:right;
+      margin-right: 5; margin-left:  200;
+     }
+
+     h1{color: rgb(44, 27, 27); text-transform: capitalize;}
+
+body{
+    font-size: 20px;
+     background-image: url(Numerique.jpg);
+     background-repeat: repeat;
+     background-position: center center;
+    }

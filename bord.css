@@ -1,0 +1,24 @@
+.r2{font-weight: bold; color: red; background-color: cornsilk;}
+.r3{background-color:coral ;}
+.r1{text-align: center; background-color: lightgoldenrodyellow ;}
+.t2{font-weight: bold; background-color: chartreuse; position: relative; height: 80px; width: 150px; padding: 50;}
+.r4{background-color: rgb(169, 230, 13); writing-mode: vertical-rl;}
+.r5{background-color: pink;}
+.r6{background-color: rosybrown;}
+.r7{background-color: white;}
+.r8{background-color: mistyrose;}
+.r9{background-color: powderblue;}
+.r{background-color: beige;}
+.rl{margin-right:30 ; margin-left: auto;}
+.tourne{ position: absolute; white-space: nowrap;  transform-origin: 0 100%; transform: rotate(-45deg);}
+table{
+    border-collapse: collapse; border-style: double; height: 40%; font-size: 30px; text-align:center; 
+    transition:transform 0.3s ease-in-out; 
+}
+table:hover{
+    transform: scale(1.05);cursor: pointer; box-shadow: 0 10px 20px rgba(0 0 0 0.2); z-index: 10;
+    border-color:black;
+}
+
+td{border: 1px solid black; }
+body{background-color: rgba(255, 255, 255, 0.925);  mix-blend-mode:multiply;}
